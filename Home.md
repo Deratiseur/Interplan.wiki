@@ -1,4 +1,4 @@
-Premier test de Wiki pour L'interplan. test sur la Description des sorts :  
+Premier test de Wiki pour L'interplan. Test sur la liste et les effets des sorts :  
 **Niveau 1 :** 
 - Explosion de feu :  
 _Petite zone autour du mage : 1D4 de feu/niveau, max 10D4. Jet de sauvegarde pour ½._  
