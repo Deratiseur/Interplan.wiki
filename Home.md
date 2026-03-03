@@ -13,9 +13,9 @@ _Petite zone autour du mage : 1D4 contondants et répulsion sur 10 mètre. Jet d
 - Absence :  
 _Personnel : pas là et affecté par rien pendant 2 rounds._ 
 - Mot de pouvoir : Arrêt :  
-_cible : si moins de 6 DV, mouvement fixé à 0 pour 4 round. Si de 6 dvs, jds permis pour limiter à 2 rounds._ 
+_cible : si moins de 6 DV, mouvement fixé à 0 pour 4 round. Si de 6 dvs : jet de sauvegarde pour limiter à 2 rounds._ 
 - Techniques de bricoleur : 
-_Personnel 20% + 2% par niveau (max 50%) en pose de piège et tente de poser un piège de voleur sous ses pieds. (raté = 25% de chance de le subir) 
+_Personnel : +20% +2% par niveau (max +50%) en Pose de piège et tente de poser un piège de voleur sous ses pieds. (raté = 25% de chance de le subir)_  
   
 **Niveau 2 :** 
 - Précision :  
@@ -25,7 +25,7 @@ _Perso : maximum de points de vie +5, +1 tous les deux niveaux, maximum +15._
 - Pulsation de flammes :  
 _Petite zone autour du mage : chaque round 2D4 de feu. Jet de sauvegarde pour ½._  
 - Frappe du serpent :  
-_Cible : attaque par round +1, multiplicateur d'attaque sournoise +1._  
+_Cible : +1 attaque par round, multiplicateur d'attaque sournoise +1._  
 - Bâton de puissance :  
 _Perso : crée arme magique : bâton enchantement/dégâts évolutifs avec le niveau (maximum magique +3, dégâts 2D12+3), pas de bonus de force._  
 - Hexalames :  
