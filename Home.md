@@ -14,7 +14,7 @@ _Petite zone autour du mage : 1D4 contondants et répulsion sur 10 mètre. Jet d
 _Personnel : pas là et affecté par rien pendant 2 rounds._ 
 - Mot de pouvoir : Arrêt :  
 _cible : si moins de 6 DV, mouvement fixé à 0 pour 4 round. Si de 6 dvs : jet de sauvegarde pour limiter à 2 rounds._ 
-- Techniques de bricoleur : 
+- Techniques de bricoleur :  
 _Personnel : +20% +2% par niveau (max +50%) en Pose de piège et tente de poser un piège de voleur sous ses pieds. (raté = 25% de chance de le subir)_  
   
 **Niveau 2 :** 
@@ -37,5 +37,5 @@ _Zone : invoque une bête 8 attaques par round pour 2D6 par attaque, jet de sauv
 - Malédiction de l'essaim :  
 _Petite zone : 1D4+1 magique (max 1D4+6) par round pendant 3 rounds et impossibilité de lancer des sorts. Jet de sauvegarde annule._ 
 - Chute de vache :  
-_Cible et petite zone autour : 3D10+3 contondants. Jet de sauvegarde pour ½.  
+_Cible et petite zone autour : 3D10+3 contondants. Jet de sauvegarde pour ½._  
 
